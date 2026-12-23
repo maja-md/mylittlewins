@@ -4,7 +4,7 @@
 Your to-do list, with a twist.
 <br>
 
-My Little Wins is a retro-inspired task management app that takes the guesswork out of deciding what to do next. Add your tasks, spin the wheel, set a focus timer, and turn completed tasks into wins.
+My Little Wins is a task management app featuring a retro-inspired spinning wheel that takes the guesswork out of deciding what to do next. Add your tasks, spin the wheel, set a focus timer, and turn completed tasks into wins.
 
 [Try the Live App →](https://mylittlewins.lovable.app/)
 <br>
